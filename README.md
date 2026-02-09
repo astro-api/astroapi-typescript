@@ -1,9 +1,15 @@
 ## Astrology API TypeScript SDK
 
+[![Get API Key](https://img.shields.io/badge/Get%20API%20Key-6C63FF?style=for-the-badge&logoColor=white)](https://dashboard.astrology-api.io/)
+[![API Documentation](https://img.shields.io/badge/API%20Documentation-FCC624?style=for-the-badge&logoColor=black)](https://api.astrology-api.io/rapidoc)
+[![Postman Collection](https://img.shields.io/badge/Postman%20Collection-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://api.astrology-api.io/best-astrology-api-postman.json)
+
 [![CI](https://github.com/astro-api/astroapi-typescript/actions/workflows/ci.yml/badge.svg)](https://github.com/astro-api/astroapi-typescript/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/@astro-api/astroapi-typescript.svg)](https://www.npmjs.com/package/@astro-api/astroapi-typescript)
 [![npm downloads](https://img.shields.io/npm/dm/@astro-api/astroapi-typescript.svg)](https://www.npmjs.com/package/@astro-api/astroapi-typescript)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?logo=typescript&logoColor=white)]()
+[![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
 
 Type-safe Node.js client for the [Astrology API v3.2.10](https://api.astrology-api.io/rapidoc). The package ships as an ESM build, exposes a modular architecture with dedicated sub-clients per endpoint family, and enforces 100 % test coverage. Publish-ready as `@astro-api/astroapi-typescript`.
 
